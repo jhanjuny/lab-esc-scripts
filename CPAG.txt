@@ -1,0 +1,62 @@
+Wave: chunkCube001_3DEk
+Type: FP32   Size: 157458752 bytes
+Rows:596 Units:Energy [eV] Start: 95.0232 Delta: 0.001635
+Columns:768 Units:None Start: -2.54148 Delta: 0.00586257
+Layers:86 Units:None Start: -1.71644 Delta: 0.0403869
+Note: None
+
+Wave: chunkCube002_3DEk
+Type: FP32   Size: 29294912 bytes
+Rows:596 Units:Energy [eV] Start: 95.0232 Delta: 0.001635
+Columns:768 Units:None Start: -2.54255 Delta: 0.00586503
+Layers:16 Units:None Start: -0.6211 Delta: 0.0826488
+Note: None
+
+Wave: chunkCube003_3DEk
+Type: FP32   Size: 53096768 bytes
+Rows:596 Units:Energy [eV] Start: 95.0232 Delta: 0.001635
+Columns:768 Units:None Start: -2.54258 Delta: 0.00586511
+Layers:29 Units:None Start: -1.71718 Delta: 0.122656
+Note: None
+
+Wave: chunkCube0044_3DEk
+Type: FP32   Size: 191635840 bytes
+Rows:760 Units:Energy [eV] Start: 115.93 Delta: 0.001635
+Columns:733 Units:None Start: -2.20226 Delta: 0.00649533
+Layers:86 Units:None Start: -1.96664 Delta: 0.0446442
+Note: None
+
+Wave: chunkCube0046_3DEk
+Type: FP32   Size: 47951720 bytes
+Rows:233 Units:Energy [eV] Start: 114.89 Delta: 0.01
+Columns:686 Units:None Start: -2.14716 Delta: 0.00650951
+Layers:75 Units:None Start: -1.73852 Delta: 0.0440683
+Note: None
+
+Wave: chunkCube0047_3DEk
+Type: FP32   Size: 47951720 bytes
+Rows:233 Units:Energy [eV] Start: 108.89 Delta: 0.01
+Columns:686 Units:None Start: -2.02375 Delta: 0.00633066
+Layers:75 Units:None Start: -1.73494 Delta: 0.042859
+Note: None
+
+Wave: chunkCube0049_3DEk
+Type: FP32   Size: 47312368 bytes
+Rows:233 Units:Energy [eV] Start: 108.89 Delta: 0.01
+Columns:686 Units:None Start: -2.01216 Delta: 0.00633925
+Layers:74 Units:None Start: -1.78258 Delta: 0.0435007
+Note: None
+
+Wave: chunkCube0087_3DEk
+Type: FP32   Size: 47312368 bytes
+Rows:233 Units:Energy [eV] Start: 114.89 Delta: 0.01
+Columns:686 Units:None Start: -2.14029 Delta: 0.00651111
+Layers:74 Units:None Start: -1.86658 Delta: 0.0446666
+Note: None
+
+Wave: chunkCube0088_3DEk
+Type: FP32   Size: 47312368 bytes
+Rows:233 Units:Energy [eV] Start: 114.89 Delta: 0.01
+Columns:686 Units:None Start: -2.1032 Delta: 0.00651013
+Layers:74 Units:None Start: -1.77074 Delta: 0.0446768
+Note: None
